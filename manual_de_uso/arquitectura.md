@@ -7,11 +7,9 @@ Estos archivos sirven para darle la logica a lo declarado en el programa.
 
 # Funcionamiento del programa:
 Hay un archivo llamado grafico .cpp y es el encargado de crear ventanas y de plasmar en ella figuras, texturas o logica del escenario que esta en otras clases.
-## Jugador.hpp y cpp:
-en jugador hpp esta la clase declarada  con sus variables y funciones que debe de tener la clase.
-el cpp del archivo implementa lo que deben de hacer esas funciones declaradas.
-
-las funciones que estan en jugador hpp declaraDAS Son:
+## Jugador.hpp:
+jugador hpp tiene declarado todo lo necesario para controlar o construir al jugador(la logica de esta clase esta en su respectivo cpp ➡️➡️ [jugador.cpp](../cpp/jugador.cpp))
+lass funciones que estan en jugador hpp declaraDAS Son:
 ### mover(): 
 esta funcion usa sfml mas los if para mover la figura al presionar ciertas teclas.
 Los if  que estan en la funcion comrpueban si se presiono dicha tecla y con esa informacion modifican el eje x o el eje y dependiendo de lo presionado.
